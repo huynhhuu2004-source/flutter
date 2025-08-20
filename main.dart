@@ -6,7 +6,7 @@ class sinhVien{
     int age;
     String grade;
 
-      SinhVien() {
+    SinhVien() {
     id = 0;
     name = '';
     age = 0;
@@ -64,4 +64,6 @@ void main() {
       }
     }
     max.inforSinhVien();
+
+    
 }
